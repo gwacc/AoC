@@ -1,0 +1,40 @@
+# Advent of Code: exclude 2025 and text files at every depth
+/2025/
+*.txt
+
+# Editor settings and local history
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+.history/
+.ionide/
+*.swp
+*.swo
+*~
+
+# Java build output and caches
+*.class
+*.jar
+bin/
+out/
+build/
+target/
+.gradle/
+
+# Local agent settings and credentials
+.codex/
+.agents/
+AGENTS.md
+.aws/
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
